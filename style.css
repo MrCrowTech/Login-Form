@@ -1,5 +1,5 @@
 :root {
-  --color-bg: #ffe15c;
+  --color-bg: #22217a;
   --color-card: #FFFFFF;
   --color-card-border: #000000;
   --color-text: #000000;
@@ -46,7 +46,7 @@ body {
 }
 
 .badge span {
-    background-color: #a78bfa;
+    background-color: #4ade80;
     padding: 5px 10px;
     border: 3px solid var(--color-button-text);
     border-radius: 8px;
@@ -110,7 +110,7 @@ body {
     width: 100%;
     border: 3px solid #111;
     padding: 14px;
-    background-color: #4ade80;
+    background-color: #a78bfa;
     border-radius: 10px;
     box-shadow: 5px 5px 0 #111;
     cursor: pointer;
